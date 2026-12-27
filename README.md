@@ -6,6 +6,14 @@ I'm a second-year Digital Development student at ISTA Roches Noires, OFPPT. I bu
 
 I'm looking for a one-month final-year internship in full-stack development.
 
+## [IN FOCUS · Interactive portfolio](https://adilaameur451-source.github.io/)
+
+[![IN FOCUS opening scene](https://adilaameur451-source.github.io/docs/intro.jpg)](https://adilaameur451-source.github.io/)
+
+I built a scroll-controlled portfolio with vanilla JavaScript, CSS 3D transforms and native video. One timeline connects my portrait, six project showcases and education. A reading mode makes the same work accessible without motion.
+
+[Visit the portfolio](https://adilaameur451-source.github.io/) · [Explore the source](https://github.com/adilaameur451-source/adilaameur451-source.github.io) · [Download my CV](https://adilaameur451-source.github.io/Adil-Aameur-CV.pdf)
+
 ## Selected work
 
 | Project | What I worked on |
@@ -14,7 +22,6 @@ I'm looking for a one-month final-year internship in full-stack development.
 | [ISTA Roches Noires](https://future-forge-90.lovable.app/) | A training portal with programmes, events and campus activities |
 | [RecipeHub](https://dish-dex-verse.lovable.app/) | A recipe discovery interface with category browsing |
 | [Snack Palmier](https://snack-palm-refine.lovable.app/) | A restaurant menu with category filters, prices and ordering links |
-| Personal portfolio | An interactive 3D project gallery with a keyboard-accessible grid |
 
 ## Tools I use
 
